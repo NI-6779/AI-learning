@@ -65,7 +65,9 @@ Self-Expense-Tracker/
 
 ## Author
 
-**NI-6779**
+**Najmul Hasan Naim**
+
+GitHub: [NI-6779](https://github.com/NI-6779)
 
 ---
 
